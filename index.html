@@ -44,6 +44,12 @@
       line-height: 1;
     }
     h1 span { color: var(--accent); }
+    .version {
+      display: inline-block; margin: -26px 0 40px; padding: 7px 16px; border-radius: 999px;
+      background: var(--card); color: var(--muted); font-size: 15px;
+    }
+    .version strong { color: var(--accent); }
+    .dl .ver { font-size: 13px; color: var(--muted); }
     .tagline { margin: 0 0 44px; font-size: clamp(17px, 2.4vw, 21px); color: var(--muted); }
     .downloads {
       display: grid;
@@ -107,6 +113,8 @@
     <img class="logo" src="icon.png" alt="TuningChat-Logo">
     <h1>Tuning<span>Chat</span></h1>
     <p class="tagline">Der kostenlose Messenger – Fotos, Videos, Sprachnachrichten und CAD-Dateien in Originalqualität.</p>
+    <!-- Version und Datum werden bei jeder Veröffentlichung automatisch eingesetzt (release.yml) -->
+    <p class="version">Aktuelle Version <strong>1.5.1</strong> · vom 16.12.2026</p>
 
     <div class="downloads">
       <!-- iPhone / iPad: Web-App (ohne App Store) -->
@@ -115,6 +123,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
         <span class="os">iPhone / iPad</span>
         <span class="btn">Öffnen</span>
+        <span class="ver">Version 1.5.1</span>
         <span class="hint">In Safari öffnen → Teilen → „Zum Home-Bildschirm“</span>
       </a>
 
@@ -124,6 +133,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7m-3-3 3 3 3-3"/><path d="M10.5 18.5h3"/></svg>
         <span class="os">Android</span>
         <span class="btn">Herunterladen</span>
+        <span class="ver">Version 1.5.1</span>
         <span class="hint">APK-Datei öffnen und Installation erlauben</span>
       </a>
 
@@ -133,6 +143,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><path d="M8 20.5h8M12 16.5v4"/></svg>
         <span class="os">Windows</span>
         <span class="btn">Herunterladen</span>
+        <span class="ver">Version 1.5.1</span>
         <span class="hint">Kostenlos im Microsoft Store</span>
       </a>
     </div>
@@ -149,7 +160,7 @@
       <ol>
         <li>Auf „Herunterladen“ tippen und die Datei <em>TuningChat.apk</em> öffnen.</li>
         <li>Falls gefragt: „Aus dieser Quelle installieren“ erlauben.</li>
-        <li>„Installieren“ tippen. Updates gibt es immer hier auf dieser Seite.</li>
+        <li>„Installieren“ tippen. Neue Versionen meldet TuningChat selbst – einfach in der App auf „Aktualisieren“ tippen.</li>
       </ol>
       <p><strong>Windows:</strong> Im Microsoft Store auf „Herunterladen“ klicken – Updates kommen automatisch.</p>
     </details>
