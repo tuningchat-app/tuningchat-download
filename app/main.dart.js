@@ -148319,7 +148319,7 @@ case 14:g=f.a=b
 s=5
 break
 case 8:g=A.L(B.iY,A.r(B.iY).c)
-B.b.E(g,A.b(["svg","gcode","pdf"],t.s))
+B.b.E(g,A.b(["svg","eps","ai","cdr","plt","hpgl","pdf","gcode","gco","g","nc","ngc","tap","bgcode"],t.s))
 f=h
 s=15
 return A.d(A.u_(g,B.wh),$async$mw)
@@ -148474,7 +148474,7 @@ q.M(t.J).f.da(A.d_(r,r,r,r,r,B.q,r,A.T("Senden fehlgeschlagen: "+s,r,r,r,r,r,r,r
 $S:10}
 A.ara.prototype={
 $1(a){var s=null,r=A.b([new A.AP(B.wC,"Dokument","doc",B.uR,s),new A.AP(B.Y0,"Foto & Video","media",B.nk,s)],t.p)
-r.push(new A.AP(B.wS,"3D / CAD","cad",B.L,s))
+r.push(new A.AP(B.wS,"CAD & Vektor","cad",B.L,s))
 r.push(new A.AP(B.XG,"Audio","audio",B.TT,s))
 return A.ji(!0,new A.bc(B.cc,A.aXt(B.rP,r,16,24),s),B.X,!0)},
 $S:908}
